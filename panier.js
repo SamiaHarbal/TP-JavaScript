@@ -1,12 +1,9 @@
-// ============================
+
 // Exercice 1
-// ============================
 
 console.log("Bienvenue dans mon panier");
 
-// ============================
 // Exercice 2
-// ============================
 
 console.log("Exercice 2");
 
@@ -41,10 +38,7 @@ console.log("Montant HT : " + montantHT + " DH");
 console.log("Montant TVA : " + montantTVA + " DH");
 console.log("Montant TTC : " + montantTTC + " DH");
 
-// ============================
 // Exercice 3
-// ============================
-
 console.log("Exercice 3");
 
 let produit = {
@@ -75,10 +69,7 @@ console.log(produit.marque);
 
 console.log(produit);
 
-// ============================
 // Exercice 4
-// ============================
-
 console.log("Exercice 4");
 
 let p1 = {
@@ -111,60 +102,3 @@ console.log(p3);
 console.log(p1 === p2);
 console.log(p1 === p3);
 
-// ============================
-// Exercice 5
-// ============================
-
-console.log("Exercice 5");
-
-let panier = [
-    {id: 1, nom: "Clavier", prix: 250},
-    {id: 2, nom: "Souris", prix: 150},
-    {id: 3, nom: "Ecran", prix: 1800}
-];
-
-// Question 1
-console.log(panier.length);
-
-// Question 2
-console.log(panier[0]);
-console.log(panier[panier.length - 1]);
-
-// Question 3
-panier.push({
-    id: 4,
-    nom: "Casque",
-    prix: 350
-});
-
-// Question 4
-panier.unshift({
-    id: 5,
-    nom: "Webcam",
-    prix: 400
-});
-
-// Question 5
-panier.pop();
-
-// Question 6
-panier.shift();
-
-// Question 7
-panier.splice(1, 1);
-
-// Question 8
-panier.reverse();
-console.log(panier.map(p => ({...p})));
-
-// Question 9
-let copiePanier = [...panier];
-
-// Question 10
-copiePanier[0].prix = 2000;
-
-console.log("Panier original :");
-console.log(panier);
-
-console.log("Copie du panier :");
-console.log(copiePanier);
